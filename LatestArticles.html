@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Latest Articles - WishBasket</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    nav {
+      background-color: #0a0a23;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffc107;
+    }
+
+    section {
+      padding: 60px 20px 40px;
+    }
+
+    h2 {
+      font-size: 32px;
+      text-align: center;
+      margin-bottom: 40px;
+      color: #222;
+    }
+
+    .articles-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .article-box {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .article-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .article-box h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .article-box p {
+      font-size: 14px;
+      color: #555;
+      min-height: 48px;
+    }
+
+    .article-box a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 15px;
+      background-color: #0a0a23;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .article-box a:hover {
+      background-color: #1c1c40;
+    }
+
+    footer {
+      background-color: #0a0a23;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .article-box {
+        width: 90%;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="WishBasketHome.html">Home</a>
+    <a href="LatestArticles.html">Latest Articles</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Section 1: Fashion -->
+  <section>
+    <h2>Fashion Articles</h2>
+    <div class="articles-container">
+      <div class="article-box"><h3>Top 2025 Kurti Trends</h3><p>Explore the hottest ethnic and Indo-western styles for the year.</p><a href="https://www.amazon.in/s?k=kurti+for+women" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>How to Style a Dupatta</h3><p>Creative ways to wear your dupatta with modern and classic outfits.</p><a href="https://www.amazon.in/s?k=dupatta+styling" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Wedding Season Saree Picks</h3><p>Elegant and trending sarees perfect for wedding season 2025.</p><a href="https://www.amazon.in/s?k=wedding+sarees" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Workwear for Women</h3><p>Office-friendly styles to keep you looking sharp and confident.</p><a href="https://www.amazon.in/s?k=women+workwear" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Best Blouse Designs</h3><p>Trendy and timeless blouse designs to elevate your look.</p><a href="https://www.amazon.in/s?k=blouse+designs" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Trendy Jhumkas to Buy</h3><p>Find perfect jhumkas to complement every outfit.</p><a href="https://www.amazon.in/s?k=jhumkas" target="_blank">Buy Now</a></div>
+    </div>
+  </section>
+
+  <!-- Section 2: Travel -->
+  <section>
+    <h2>Travel Articles</h2>
+    <div class="articles-container">
+      <div class="article-box"><h3>Weekend Trip Essentials</h3><p>All-in-one guide to packing smart for weekend escapes.</p><a href="https://www.amazon.in/s?k=weekend+travel+essentials" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Camping Gear Checklist</h3><p>Make your next camping trip safe and memorable.</p><a href="https://www.amazon.in/s?k=camping+gear" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Portable Chargers for Long Trips</h3><p>Never run out of power while exploring.</p><a href="https://www.amazon.in/s?k=power+bank" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Best Sunglasses Under ₹1000</h3><p>Affordable and stylish options to protect your eyes.</p><a href="https://www.amazon.in/s?k=sunglasses" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Reusable Water Bottles</h3><p>Stay hydrated with eco-friendly reusable bottles.</p><a href="https://www.amazon.in/s?k=water+bottles" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>International Power Adapters</h3><p>Travel overseas? Don’t forget a universal adapter.</p><a href="https://www.amazon.in/s?k=international+power+adapter" target="_blank">Buy Now</a></div>
+    </div>
+  </section>
+
+  <!-- Section 3: Electronics -->
+  <section>
+    <h2>Electronics Articles</h2>
+    <div class="articles-container">
+      <div class="article-box"><h3>Top Smartwatches in 2025</h3><p>The latest smartwatches ranked for performance and price.</p><a href="https://www.amazon.in/s?k=smartwatches" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Power Banks Worth Buying</h3><p>Compare battery life, fast charging, and durability.</p><a href="https://www.amazon.in/s?k=power+banks" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Bluetooth Speakers Under ₹1500</h3><p>Portable speakers with deep bass on a budget.</p><a href="https://www.amazon.in/s?k=bluetooth+speakers" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Webcams for Online Classes</h3><p>High-res, low-light webcams for students and teachers.</p><a href="https://www.amazon.in/s?k=webcams" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Laptop Cooling Pads</h3><p>Keep your laptop cool and efficient for longer use.</p><a href="https://www.amazon.in/s?k=laptop+cooling+pad" target="_blank">Buy Now</a></div>
+      <div class="article-box"><h3>Noise-Cancelling Headphones</h3><p>Block out distractions while working or studying.</p><a href="https://www.amazon.in/s?k=noise+cancelling+headphones" target="_blank">Buy Now</a></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 WishBasket. All rights reserved.
+  </footer>
+
+</body>
+</html>
